@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────────────────────
+#  AI Mandi — Crop Price Predictor
+#  Requirements File
+#  Python >= 3.10 recommended (tested on 3.13)
+# ─────────────────────────────────────────────────────────────
+
+# ── Web Framework & API ──
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# ── Dashboard UI ──
+streamlit==1.35.0
+
+# ── Machine Learning & Deep Learning ──
+tensorflow==2.16.1          # LSTM model (includes Keras)
+prophet==1.1.5              # Meta Prophet for trend forecasting
+scikit-learn==1.4.2         # MinMaxScaler, metrics (MAE, RMSE, R2)
+
+# ── Data Processing ──
+pandas==2.2.2
+numpy==1.26.4
+
+# ── Model Serialization ──
+joblib==1.4.2               # residual_scaler.gz
+# pickle is part of Python stdlib — no install needed
+
+# ── HTTP / Data Ingestion ──
+requests==2.32.2            # Agmarknet API calls (data.gov.in)
+
+# ── Visualization (used in model.py for diagnostics) ──
+matplotlib==3.9.0
+
+# ── Optional: for running Jupyter notebooks (exploration) ──
+# jupyter==1.0.0

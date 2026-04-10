@@ -1,0 +1,8 @@
+type,name,crop,region,grade,price,quantity,timestamp
+buyer,k,wheat,Delhi,Grade A,2200,1000,2024-06-01 10:00:00
+seller,ramji,rice,Delhi,Grade B,2100,1500,2024-06-01 10:00:00
+buyer,k,mustard,Delhi,Grade A,2400,800,2024-06-01 10:00:00
+Buyer,k,Mustard,Gujarat,A,2200,50,2026-03-28 12:36:57.829693
+Buyer,k,Wheat,Gujarat,A,2200,50,2026-03-28T14:18:32.205899
+Seller,paras,Wheat,Punjab,A,2000,100,2026-03-30T18:37:09.637161
+Seller,shyamji mehta,Rice,MP,A,2257,45,2026-04-09T18:01:40.911913
